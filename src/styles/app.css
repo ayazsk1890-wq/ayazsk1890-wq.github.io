@@ -1,0 +1,4 @@
+.page-sheets {
+  position: relative;
+  padding-top: clamp(4px, 1vw, 12px);
+}

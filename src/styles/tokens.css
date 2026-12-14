@@ -1,0 +1,37 @@
+:root {
+  /* ── Brand palette ─────────────────────────────────────── */
+  --yellow-light: #ffe17a;
+  --yellow: #fec72d;
+  --gold: #fcb913;
+  --paper: #f7f7f5;
+  --paper-soft: #efefe9;
+  --ink: #111111;
+  --ink-soft: #292823;
+  --muted: #6d6552;
+  --muted-ink: #a8a294;
+  --line: rgba(17, 17, 17, 0.16);
+  --line-strong: rgba(17, 17, 17, 0.32);
+  --line-on-ink: rgba(247, 247, 245, 0.18);
+
+  /* ── Type ──────────────────────────────────────────────── */
+  --font-display: 'Archivo', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-body: 'Manrope', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-accent: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+
+  /* ── Shape & depth ─────────────────────────────────────── */
+  --radius-xs: 10px;
+  --radius-sm: 16px;
+  --radius-md: 24px;
+  --radius-lg: 32px;
+  --radius-xl: clamp(28px, 3.4vw, 46px);
+  --border: 2px solid var(--ink);
+  --shadow-soft: 0 30px 70px -30px rgba(91, 58, 0, 0.5);
+  --shadow-card: 0 18px 40px -26px rgba(60, 38, 0, 0.55);
+  --shadow-pill: 0 16px 30px -16px rgba(17, 17, 17, 0.55);
+
+  /* ── Layout ────────────────────────────────────────────── */
+  --container: 1240px;
+  --header-height: 78px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+}

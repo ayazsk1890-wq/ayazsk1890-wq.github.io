@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-label="Portrait placeholder — replace with your own photo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE58C"/>
+      <stop offset=".52" stop-color="#FEC72D"/>
+      <stop offset="1" stop-color="#F0AE12"/>
+    </linearGradient>
+    <linearGradient id="disc" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#FFF9E6"/>
+      <stop offset="1" stop-color="#F7EFD8"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".48" r=".52">
+      <stop offset="0" stop-color="#FFE17A"/>
+      <stop offset=".72" stop-color="#FFE17A" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#FFE17A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bust" x1="0" y1="0" x2="0.72" y2="1">
+      <stop offset="0" stop-color="#35332D"/>
+      <stop offset=".48" stop-color="#1A1917"/>
+      <stop offset="1" stop-color="#090908"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.4" fill="#111111"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="disc-clip">
+      <circle cx="450" cy="540" r="330"/>
+    </clipPath>
+    <clipPath id="frame">
+      <rect width="900" height="1200"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="900" height="1200" fill="url(#bg)"/>
+
+    <!-- warm background shapes -->
+    <circle cx="760" cy="180" r="300" fill="#FFE17A" opacity=".55"/>
+    <circle cx="100" cy="1080" r="370" fill="#FCB913"/>
+    <circle cx="120" cy="220" r="210" fill="#FFE17A" opacity=".3" filter="url(#soft)"/>
+    <rect x="0" y="1010" width="260" height="120" fill="url(#dots)" opacity=".16"/>
+    <rect x="700" y="60" width="180" height="90" fill="url(#dots)" opacity=".18"/>
+
+    <!-- orbit rings -->
+    <circle cx="450" cy="540" r="364" fill="none" stroke="#111111" stroke-opacity=".2" stroke-width="2" stroke-dasharray="3 12"/>
+    <circle cx="450" cy="540" r="408" fill="none" stroke="#111111" stroke-opacity=".09" stroke-width="2"/>
+
+    <!-- portrait disc -->
+    <circle cx="450" cy="540" r="330" fill="url(#disc)"/>
+    <g clip-path="url(#disc-clip)">
+      <rect x="120" y="210" width="660" height="660" fill="#FFF4CC"/>
+      <circle cx="450" cy="480" r="252" fill="url(#halo)"/>
+      <path d="M0 560 C170 500 250 560 320 620" fill="none" stroke="#111111" stroke-opacity=".08" stroke-width="2"/>
+      <path d="M580 260 C650 330 690 400 700 480" fill="none" stroke="#111111" stroke-opacity=".08" stroke-width="2"/>
+
+      <!-- shoulders -->
+      <path d="M112 872 C144 762 272 704 450 704 C628 704 756 762 788 872 Z" fill="url(#bust)"/>
+      <path d="M112 872 C144 762 272 704 450 704" fill="none" stroke="#FFE17A" stroke-opacity=".2" stroke-width="6"/>
+
+      <!-- neck -->
+      <path d="M380 596 h140 v128 c0 44 -140 44 -140 0 z" fill="#151513"/>
+
+      <!-- head -->
+      <ellipse cx="450" cy="470" rx="148" ry="174" fill="url(#bust)"/>
+      <ellipse cx="598" cy="500" rx="21" ry="37" fill="#1B1A17"/>
+      <ellipse cx="302" cy="500" rx="21" ry="37" fill="#1B1A17"/>
+
+      <!-- hair -->
+      <path d="M302 450 C296 336 358 280 450 280 C542 280 604 336 598 450 C574 400 530 374 490 366 C450 358 420 374 386 398 C352 422 330 438 302 450 Z" fill="#080807"/>
+      <path d="M336 374 C380 330 424 312 470 312" fill="none" stroke="#5A574C" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- rim light -->
+      <path d="M588 366 C616 424 618 544 588 604" fill="none" stroke="#FFE17A" stroke-opacity=".65" stroke-width="7" stroke-linecap="round"/>
+      <path d="M650 738 C716 774 760 814 786 870" fill="none" stroke="#FFE17A" stroke-opacity=".32" stroke-width="5" stroke-linecap="round"/>
+
+      <!-- collar -->
+      <path d="M346 748 C394 796 506 796 554 748" fill="none" stroke="#33322E" stroke-width="5"/>
+
+      <!-- base fade -->
+      <rect x="120" y="806" width="660" height="64" fill="#0A0A09" opacity=".5"/>
+    </g>
+    <circle cx="450" cy="540" r="330" fill="none" stroke="#111111" stroke-opacity=".45" stroke-width="2"/>
+
+    <!-- editorial marks -->
+    <path d="M450 128 L459 158 L489 167 L459 176 L450 206 L441 176 L411 167 L441 158 Z" fill="#111111"/>
+    <g stroke="#111111" stroke-opacity=".32" stroke-width="2">
+      <path d="M58 84 h58"/>
+      <path d="M58 96 h34"/>
+      <path d="M784 1112 h58"/>
+      <path d="M808 1124 h34"/>
+    </g>
+    <g fill="#111111" fill-opacity=".4">
+      <circle cx="806" cy="84" r="4"/>
+      <circle cx="826" cy="84" r="4"/>
+      <circle cx="846" cy="84" r="4"/>
+    </g>
+
+    <!-- frame + grain -->
+    <rect x="26" y="26" width="848" height="1148" fill="none" stroke="#111111" stroke-opacity=".16" stroke-width="2"/>
+    <rect width="900" height="1200" filter="url(#grain)" opacity=".14" style="mix-blend-mode:multiply"/>
+  </g>
+</svg>
