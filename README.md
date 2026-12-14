@@ -4,6 +4,9 @@ A premium, fully responsive personal portfolio built with **React + Vite**.
 Warm yellow / golden-orange palette, oversized typography, a browser-style hero
 frame and subtle motion throughout.
 
+**Live site:** https://ayazsk1890-wq.github.io/
+**Source:** https://github.com/ayazsk1890-wq/ayazsk1890-wq.github.io
+
 ---
 
 ## Quick start
@@ -167,23 +170,26 @@ You can also deploy from the CLI by running `npx vercel` in the project folder.
 
 ### Option C — GitHub Pages
 
-1. Uncomment and set the base path in `vite.config.js`:
+This project is already deployed as a **user site** at
+`https://ayazsk1890-wq.github.io/`, served from the `gh-pages` branch.
+Because it lives at the root of the account, `base` stays at `/`.
 
-```js
-base: '/your-repo-name/',
-```
-
-2. Build and publish:
+To publish future edits:
 
 ```bash
 npm run build
-npx gh-pages -d dist
+npx gh-pages -d dist -b gh-pages
 ```
 
-3. In the repo, go to **Settings → Pages** and select the `gh-pages` branch.
-   Your site appears at `https://username.github.io/your-repo-name/`.
+GitHub Pages automatically refreshes within a minute or two. If you use a
+**project site** instead (`https://username.github.io/repo-name/`), uncomment
+and set the base path in `vite.config.js` first:
 
-> If you deploy to a custom domain, remove the `base` setting.
+```js
+base: '/repo-name/',
+```
+
+> If you deploy to a custom domain, keep `base` at `/`.
 
 ### Option D — Cloudflare Pages
 
